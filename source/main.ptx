@@ -1,0 +1,258 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<!--********************************************************************
+Copyright 2015 Robert A. Beezer
+
+This file is part of MathBook XML.
+
+MathBook XML is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 2 or version 3 of the
+License (at your option).
+
+MathBook XML is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU General Public License for more details.
+
+You should have received a copy of the GNU General Public License
+along with MathBook XML.  If not, see <http://www.gnu.org/licenses/>.
+*********************************************************************-->
+
+<!-- To process this file with PreTeXt-CLI do                                                     -->
+<!--                                                                                              -->
+<!-- (1) HTML:                                                                                    -->
+<!--     pretext build html                                                                       -->
+<!--                                                                                              -->
+<!-- (2) LaTeX:                                                                                   -->
+<!--     pretext build latex                                                                      -->
+<!--                                                                                              -->
+<!-- (3) PDF:                                                                                     -->
+<!--     pretext build pdf                                                                        -->
+
+
+<!-- To process this file with xsltproc do                                                        -->
+<!--                                                                                              -->
+<!-- (1) LaTeX/PDF:                                                                               -->
+<!--     xsltproc -o minimal.tex PATH_TO/mathbook/xsl/pretext-latex.xsl source/main.ptx           -->
+<!--     pdflatex minimal.tex                                                                     -->
+<!--     xelatex minimal.tex                                                                      -->
+<!--                                                                                              -->
+<!-- (2) HTML:                                                                                    -->
+<!--     xsltproc PATH_TO/mathbook/xsl/pretext-html.xsl source/main.ptx                           -->
+<!--     <browser>  minimal.html                                                                  -->
+<!--                                                                                              -->
+<!-- (3) CoCalc worksheet (parameter causes a single file for output)                             -->
+<!--     REMOVE the "X" in the double dash (which is not legal in an XML comment)                 -->
+<!--     xsltproc -X-stringparam chunk.level 0 PATH_TO/mathbook/xsl/pretext-smc.xsl source/main.ptx   -->
+<!--     <CoCalc> minimal.sagews                                                                  -->
+<!--                                                                                              -->
+<!-- (4) Sage doctesting                                                                          -->
+<!--     REMOVE the "X" in the double dash (which is not legal in an XML comment)                 -->
+<!--     xsltproc -X-stringparam chunk.level 0 PATH_TO/mathbook/xsl/pretext-sage-doctest.xsl source/main.ptx  -->
+<!--     <read further instructions in> minimal.py                                                -->
+
+<pretext>
+
+    <docinfo>
+        <macros>
+        \newcommand{\doubler}[1]{2#1}
+        </macros>
+    </docinfo>
+
+    <book xml:id="minimal">
+        <title>A Minimal Book</title>
+
+        <frontmatter>
+
+            <bibinfo>
+                <author>
+                    <personname>Karen Gunderson</personname>
+                    <institution>University of Manitoba</institution>
+                </author>
+                <date><today /></date>
+            </bibinfo>
+
+           <titlepage>
+             <titlepage-items/>
+           </titlepage>
+
+        </frontmatter>
+
+
+        <chapter xml:id="ch-">
+            <title>Testing tables</title>
+            
+        
+
+            <section xml:id="sec-truth-tables">
+                <title>Truth Tables</title>
+
+                <p>Truth tables are a mathematical table used in logic—specifically in connection with Boolean algebra, boolean functions, and propositional calculus.</p>
+
+                <p>
+                    Set <m>r = [(p\rightarrow \neg q)\wedge (p\rightarrow  q)]</m> and <m>w = r \leftrightarrow \neg p</m>.  The truth table for <m>w</m> is:
+                </p>
+                <table>
+                    <title>Truth table for <m>w</m></title>
+                    <tabular halign="center">
+                        <col right="minor"/>
+                        <col right="medium"/>
+                        <col right="medium"/>
+                        <col right="medium"/>
+                        <col right="medium"/>
+                        <col right="medium"/>
+                        <col right="medium"/>
+                        <col/>
+                        <row bottom='minor'>
+                            <cell><m>p</m></cell>
+                            <cell><m>q</m></cell>
+                            <cell><m>\neg p</m></cell>
+                            <cell><m>\neg q</m></cell>
+                            <cell><m>p \to \neg q</m></cell>
+                            <cell><m>p \to q</m></cell>
+                            <cell><m>r</m></cell>
+                            <cell><m>w</m></cell>
+                        </row>
+                        <row>
+                            <cell>0</cell>
+                            <cell>0</cell>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                        </row>
+                        <row>
+                            <cell>0</cell>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                            <cell>0</cell>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                        </row>
+                        <row>
+                            <cell>1</cell>
+                            <cell>0</cell>
+                            <cell>0</cell>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                            <cell>0</cell>
+                            <cell>0</cell>
+                            <cell>1</cell>
+                        </row>
+                        <row>
+                            <cell>1</cell>
+                            <cell>1</cell>
+                            <cell>0</cell>
+                            <cell>0</cell>
+                            <cell>0</cell>
+                            <cell>1</cell>
+                            <cell>0</cell>
+                            <cell>1</cell>
+                        </row>
+                    </tabular>
+                </table>
+                
+            </section>
+
+       
+
+            <exercises xml:id="exercises-truth-tables">
+                <title>Exercises</title>
+
+                <exercise xml:id="ex-1">
+                    <p>Construct a truth table for the expression <m>(p \wedge q) \to (p \vee q)</m>.</p>
+                </exercise>
+
+                   
+
+                <exercise xml:id="ex-2">
+                    <statement>
+                        <p>
+                            Construct a truth table for the expression <m> ((p \to q)\wedge q)\to p </m>.
+                        </p>
+                    </statement>
+                      
+                    <solution>
+                        
+                       
+                        <table>
+                            <title>Truth table for <m> ((p \to q)\wedge q)\to p </m></title>
+                            <tabular>
+                                <col right = "minor"/>
+                                <col right = "major"/>
+                                <col right = "minor"/>
+                                <col right = "minor"/>
+                                <row bottom="major">
+                                    <cell><m> p </m></cell>
+                                    <cell><m> q </m></cell>
+                                    <cell><m> p \to q </m></cell>
+                                    <cell><m> (p \to q)\wedge q </m></cell>
+                                    <cell><m> ((p \to q)\wedge q)\to p </m></cell>
+                                </row>
+                                <row>
+                                    <cell>0</cell>
+                                    <cell>0</cell>
+                                    <cell>1</cell>
+                                    <cell>0</cell>
+                                    <cell>1</cell>
+                                </row>
+                                <row>
+                                    <cell>0</cell>
+                                    <cell>1</cell>
+                                    <cell>1</cell>
+                                    <cell>1</cell>
+                                    <cell>0</cell>
+                                </row>
+                                <row>
+                                    <cell>1</cell>
+                                    <cell>0</cell>
+                                    <cell>0</cell>
+                                    <cell>0</cell>
+                                    <cell>1</cell>
+                                </row>
+                                <row>
+                                    <cell>1</cell>
+                                    <cell>1</cell>
+                                    <cell>1</cell>
+                                    <cell>1</cell>
+                                    <cell>1</cell>
+                                </row>
+                            </tabular>
+                        </table>
+                        
+                    
+                       
+                        <p>
+                            Since not all the truth values in <m>((p \to q)\wedge q)\to p</m> are true, <m>((p \to q)\wedge q)\to p</m> is not a tautology. Since they are not all false, it is not a contradiction.  It is neither.
+                        </p>
+                    </solution>
+                     
+                </exercise>
+
+             
+
+                <exercise>
+                    <statement>
+                        <p>
+                            Construct a truth table for <m> ((p \to q)\wedge (q \to r)) \wedge (\neg r \wedge p) </m>.
+                        </p>
+                    </statement>
+                </exercise>
+
+
+                
+            </exercises>
+
+        </chapter>
+
+        
+
+        
+    </book>
+
+</pretext>

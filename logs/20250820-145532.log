@@ -1,0 +1,114 @@
+WARNING : Using CLI version 2.28.2 but project's `requirements.txt`
+WARNING : is configured to use 0.7.0. Consider either installing
+WARNING : CLI version 0.7.0 or running `pretext update`
+WARNING : to update `requirements.txt` and other managed files to match 2.28.2.
+INFO    : Since no target was supplied, we will use "html".
+
+INFO    : Building target html
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : Generating any needed assets.
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/pretext-enhanced-source.xsl
+INFO    : Finished generating assets.
+
+INFO    : Preparing to build into /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/output/html.
+INFO    : discovering source file's directory name: /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source
+INFO    : verifying and expanding input directory: /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/../generated-assets
+INFO    : input directory expanded to absolute path: /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/generated-assets
+INFO    : verifying and expanding input directory: /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/../assets
+INFO    : input directory expanded to absolute path: /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/assets
+INFO    : discovering source file's directory name: /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/utilities/report-publisher-variables.xsl
+INFO    : Downloading rs services file from https://runestone.academy/cdn/runestone/latest/webpack_static_imports.xml.
+INFO    : Runestone Services via online CDN query: version 7.9.8
+INFO    : Downloading Runestone Services, version 7.9.8
+INFO    : Extracting Runestone Services from archive file
+INFO    : Building custom css theme: theme-default-modern
+INFO    : converting /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx to HTML in /var/folders/tj/f91t3d2d09l4trhf6mq3c82m0000gn/T/ptx-zcq5oqap
+INFO    : XSL conversion of /Users/karengunderson/Documents/Teaching/MATH1240-WorkingGroup/PrtxtTest/new-pretext-project/source/main.ptx by /Users/karengunderson/.ptx/2.28.2/core/xsl/pretext-html.xsl
+INFO    : messages from the log for XSL processing:
+WARNING : * PTX:WARNING: The "" style requested in publication/html/css is deprecated. Your book will be built with theme="default-modern". See the PreTeXt Guide for options for the newer HTML themes and their specification .
+INFO    : * PTX:INFO:   checking ONLY the last TWO YEARS of element deprecations.
+Rerun with the string parameter "author.deprecations.all" set to "yes" to check your source against all deprecations.
+INFO    : successful application of /Users/karengunderson/.ptx/2.28.2/core/xsl/pretext-html.xsl
+INFO    : Removing temporary directory /var/folders/tj/f91t3d2d09l4trhf6mq3c82m0000gn/T/ptx-zcq5oqap
+INFO    : Removing temporary directory /var/folders/tj/f91t3d2d09l4trhf6mq3c82m0000gn/T/ptx-r28flfm8
+INFO    : 
+Finished build for target html. Run `pretext view html` to see the results.
+
+INFO    : 
+Success!  Built requested target(s) without errors.
+
+INFO    : 
